@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shamarcassim1219-cmd.github.io/vidro/sitemap.xml

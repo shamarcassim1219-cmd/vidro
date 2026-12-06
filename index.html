@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vidro: video downloader for Android (TikTok, Instagram, Facebook)</title>
+<meta name="description" content="Vidro is an Android app that saves TikTok videos without watermark, plus Instagram, Facebook and videos you find on Google. Fast, and it resumes. Download the APK.">
+<link rel="canonical" href="https://shamarcassim1219-cmd.github.io/vidro/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101715">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vidro">
+<meta property="og:title" content="Vidro: video downloader for Android">
+<meta property="og:description" content="Save TikTok videos without watermark, plus Instagram, Facebook and web videos. Fast, and it resumes.">
+<meta property="og:url" content="https://shamarcassim1219-cmd.github.io/vidro/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233D8062'/%3E%3Cpath d='M14 18h10l8 22 8-22h10L36 50h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"SoftwareApplication","name":"Vidro","alternateName":"Vidro video downloader","applicationCategory":"MultimediaApplication","operatingSystem":"Android 10 or newer","description":"Android app that saves TikTok videos without watermark, plus Instagram, Facebook and web videos.","url":"https://shamarcassim1219-cmd.github.io/vidro/","author":{"@type":"Person","name":"Shamar"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Does Vidro work on iPhone?","acceptedAnswer":{"@type":"Answer","text":"No. Vidro is made for Android phones only."}},
+{"@type":"Question","name":"How do I get Vidro?","acceptedAnswer":{"@type":"Answer","text":"Vidro works with a license key. Message us to get the app and your key."}}]}
+]}
+</script>
+<style>
+:root{--bg:#101715;--card:#1D2924;--card2:#26342D;--acc:#3D8062;--acc2:#1F5A44;--tx:#EDF1EA;--sub:#A3AEA5;--hair:rgba(255,255,255,.09);color-scheme:dark}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:17px/1.47 Inter,-apple-system,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;height:48px;display:grid;place-items:center;font-weight:600;font-size:17px;background:rgba(16,23,21,.72);-webkit-backdrop-filter:saturate(1.7) blur(22px);backdrop-filter:saturate(1.7) blur(22px);border-bottom:.5px solid var(--hair)}
+.w{max-width:760px;margin:0 auto;padding:0 20px}
+.head{display:flex;gap:18px;align-items:flex-start;padding:26px 0 8px}
+.ico{flex:none;width:112px;height:112px;border-radius:27px;background:linear-gradient(145deg,#4a9873,var(--acc2));display:grid;place-items:center;color:#fff;font-weight:700;font-size:62px;box-shadow:0 8px 24px rgba(0,0,0,.4),inset 0 0 0 .5px rgba(255,255,255,.25)}
+h1{font-size:26px;line-height:1.15;font-weight:700;letter-spacing:-.02em}
+h1 span{display:block;font-size:15px;font-weight:400;color:var(--sub);letter-spacing:0;margin-top:4px}
+.go{display:inline-block;margin-top:14px;background:var(--acc);color:#fff;text-decoration:none;font-weight:600;font-size:16px;padding:9px 24px;border-radius:999px}
+.go:active{transform:scale(.96)}
+.note{color:var(--sub);font-size:13px;margin:10px 0 0}
+.note a{color:#8FD0AE}
+.info{display:flex;overflow-x:auto;margin:20px -20px 0;padding:14px 20px;border-top:.5px solid var(--hair);border-bottom:.5px solid var(--hair);scrollbar-width:none}
+.info div{flex:1 0 auto;min-width:104px;text-align:center;padding:0 10px;border-left:.5px solid var(--hair)}
+.info div:first-child{border-left:0}
+.info small{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;color:var(--sub)}
+.info b{display:block;font-size:22px;line-height:1.3}
+.info i{display:block;font-style:normal;font-size:12px;color:var(--sub)}
+h2{font-size:22px;font-weight:700;letter-spacing:-.01em;margin:30px 0 12px}
+.shots{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 8px;scrollbar-width:none}
+.scr{flex:none;width:210px;height:400px;scroll-snap-align:start;background:#0B110F;border:.5px solid var(--hair);border-radius:28px;padding:14px;overflow:hidden}
+.pic{height:104px;border-radius:12px;background:linear-gradient(135deg,#2c4a3c,#16241d 60%,#3D8062);display:grid;place-items:center;font-size:26px}
+.pt{font-weight:600;font-size:14px;margin:10px 0 5px}
+.chip{display:inline-block;background:var(--card);border-radius:20px;padding:1px 9px;font-size:11px;color:var(--sub);margin:0 3px 3px 0}
+.cr{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:12px;padding:8px;margin:8px 0;font-size:12px}
+.av{flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-weight:700}
+.cr small{display:block;color:var(--sub)}
+.vb{margin-left:auto;background:var(--acc);border-radius:14px;padding:3px 10px;font-weight:600}
+.q{background:var(--card);border-radius:10px;padding:8px 12px;font-size:12px;margin-top:5px;color:var(--sub)}
+.q.on{border:1.5px solid var(--acc);color:var(--tx);background:#203A2E}
+.dl{background:var(--acc);text-align:center;border-radius:12px;padding:9px;font-weight:600;font-size:13px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:10px}
+.grid i{aspect-ratio:3/4;border-radius:8px;background:linear-gradient(160deg,#2c4a3c,#16241d)}
+.grid i:nth-child(3n){background:linear-gradient(160deg,#3D8062,#16241d)}
+.bar{height:6px;border-radius:3px;background:var(--card2);margin:12px 0 6px;overflow:hidden}.bar u{display:block;width:72%;height:100%;background:var(--acc);border-radius:3px}
+.desc{color:#C9D3CA}
+.list{background:var(--card);border-radius:18px;overflow:hidden}
+.row{display:flex;gap:14px;align-items:center;padding:13px 16px;border-top:.5px solid var(--hair)}
+.row:first-child{border-top:0}
+.row s{flex:none;width:34px;height:34px;border-radius:9px;background:var(--acc);display:grid;place-items:center;text-decoration:none;font-weight:700;color:#fff}
+.row b{display:block;font-weight:600;line-height:1.25}.row span{color:var(--sub);font-size:14px}
+details{border-top:.5px solid var(--hair)}
+details:first-child{border-top:0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:15px 16px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:rotate(-45deg);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--sub);font-size:15px;padding:0 16px 16px}
+footer{text-align:center;color:var(--sub);font-size:13px;padding:38px 0 50px}
+footer b{display:block;color:var(--tx);font-weight:600;margin-bottom:4px}
+footer p{max-width:30em;margin:8px auto 0}
+:focus-visible{outline:3px solid #8FD0AE;outline-offset:3px}
+</style>
+</head>
+<body>
+<div class="top">Vidro</div>
+<div class="w">
+<main>
+<section class="head" id="get">
+<div class="ico" aria-hidden="true">V</div>
+<div>
+<h1>Vidro<span>Video downloader for Android</span></h1>
+<!-- TODO: put the real APK link in href below -->
+<a class="go" id="apk" href="#get">Download APK</a>
+<p class="note">Android 10 or newer. Needs a license key: <a id="contact" href="https://wa.me/94703327225?text=Hi%2C%20I%20want%20a%20Vidro%20license%20key" target="_blank" rel="noopener">message us on WhatsApp</a></p>
+</div>
+</section>
+
+<div class="info" role="list">
+<div role="listitem"><small>DOWNLOADS</small><b>5,000+</b><i>app downloads</i></div>
+<div role="listitem"><small>TRUSTED BY</small><b>1,000+</b><i>users</i></div>
+<div role="listitem"><small>ANDROID</small><b>10+</b><i>or newer</i></div>
+</div>
+
+<h2>Preview</h2>
+<div class="shots" aria-label="Screens of the app">
+<div class="scr"><div class="pic" aria-hidden="true">&#9654;</div><div class="pt">Dance practice, take 3</div><span class="chip">TikTok</span><span class="chip">No watermark</span><span class="chip">0:17</span>
+<div class="cr"><div class="av">C</div><div>Creator name<small>@creator</small></div><div class="vb">Videos</div></div>
+<div class="q on">1280p &nbsp;&bull;&nbsp; Highest</div><div class="q">1024p</div><div class="dl">Download</div></div>
+<div class="scr"><div class="pt" style="font-size:16px">Creator name</div><small style="color:var(--sub)">@creator</small>
+<div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="scr"><div class="pic" aria-hidden="true">&#9654;</div><div class="pt">Saving to your phone</div><div class="bar"><u></u></div><small style="color:var(--sub)">72% &nbsp;&bull;&nbsp; fast, 16 parts</small>
+<div class="q on" style="margin-top:14px">Done: it is in your gallery</div></div>
+</div>
+
+<h2>About</h2>
+<p class="desc">Paste a link from TikTok, Instagram or Facebook, pick a quality and save it. TikTok videos come without the watermark. You can also search Google inside Vidro and save the video you find.</p>
+
+<h2>What you get</h2>
+<div class="list" id="features">
+<div class="row"><s aria-hidden="true">&#10003;</s><div><b>No watermark</b><span>TikTok videos save clean.</span></div></div>
+<div class="row"><s aria-hidden="true">&#8595;</s><div><b>Fast, and it resumes</b><span>Carries on after a drop.</span></div></div>
+<div class="row"><s aria-hidden="true">&#9654;</s><div><b>Photo posts to video</b><span>Slideshow MP4 with the song.</span></div></div>
+<div class="row"><s aria-hidden="true">&#8635;</s><div><b>Updates itself</b><span>New versions arrive as a notification.</span></div></div>
+</div>
+
+<h2 id="faq">Questions</h2>
+<div class="list">
+<details open><summary>Can I download TikTok videos without watermark?</summary><p>Yes. Copy the link in TikTok, paste it in Vidro and tap Download.</p></details>
+<details><summary>Does Vidro work on iPhone?</summary><p>No. Vidro is made for Android phones only.</p></details>
+<details><summary>How do I get Vidro?</summary><p>Vidro works with a license key. Message us to get the app and your key.</p></details>
+<details><summary>Some Instagram posts ask me to log in. Why?</summary><p>Instagram and Facebook hide some posts from people who are not logged in. Log in once inside Vidro and they open.</p></details>
+</div>
+</main>
+
+<footer>
+<b>&copy; 2026 Vidro. All rights reserved.</b>
+Made by Shamar
+<p>Vidro saves videos from TikTok, Instagram and Facebook, for personal use. Not affiliated with them.</p>
+</footer>
+</div>
+</body>
+</html>
